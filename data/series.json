@@ -793,19 +793,6 @@
   "date": "2026-07-19"
  },
  {
-  "league": "LCS",
-  "tier": "minor",
-  "tournament": "LCS 2026 Summer Playoffs",
-  "seriesId": 83476,
-  "matchup": "Team Liquid vs LYON",
-  "teamRight": "Team Liquid",
-  "teamLeft": "LYON",
-  "games": 4,
-  "week": "FINALS",
-  "patch": "16.17",
-  "date": "2026-10-04"
- },
- {
   "league": "INT",
   "tier": "international",
   "tournament": "Worlds 2026 Play-In",
